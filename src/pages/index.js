@@ -10,41 +10,56 @@ const navLinks = [
 
 const experiences = [
   {
-    role: "Software Engineer · University of Washington",
-    period: "Sep 2022 – Feb 2025 · Seattle, WA",
+    role: "Sr. Software Engineer · Capital One",
+    period: "Jun 2023 – Present",
     summary:
-      "Automated campus software deployments and infrastructure to deliver faster, more reliable tooling for students and staff.",
+      "Engineered enterprise-scale financial applications leveraging Java, C#, Node.js, and React.js, supporting core banking capabilities such as account services, payment processing, and financial reporting for 100K+ daily transactions.",
     highlights: [
-      "Optimized Gradle build pipelines and REST APIs to automate silent installs, cutting deployment time 50% and doubling system performance while driving a 70% user satisfaction lift.",
-      "Applied CI/CD security testing and release chain management to keep installations compliant without slowing delivery.",
-      "Orchestrated Kubernetes and Terraform infrastructure to reduce manual configuration by 60% and keep environments consistent end-to-end.",
+      "Delivered high-performance RESTful services using Node.js and Java, enabling account management, transactional reconciliation, reporting, and audit trails while achieving 99.9% uptime.",
+      "Established a microservices architecture that reduced deployment dependencies by 40%, improved system scalability, and enhanced fault isolation across distributed financial services.",
+      "Optimized MySQL database performance by designing efficient schemas, complex joins, stored procedures, and indexing strategies, resulting in 30% faster query execution for high-volume transaction data.",
+      "Strengthened application security by implementing role-based access control (RBAC), token-based authentication, and session management, ensuring adherence to financial regulatory and security standards and reducing unauthorized access incidents by 35%.",
+      "Delivered responsive and reusable UI components using React.js, HTML5, CSS3, and Bootstrap, improving page load times by 25% and enhancing user experience across modern browsers and devices.",
+      "Increased application reliability by creating comprehensive unit and integration tests with JUnit, boosting test coverage to 85%+ and reducing post-release defects by 40%.",
     ],
   },
   {
-    role: "Coding Instructor & STFC Admin · University of Washington",
-    period: "Oct 2022 – Mar 2025 · Seattle, WA",
+    role: "Software Engineer · Epic Systems",
+    period: "Jun 2021 – May 2023",
     summary:
-      "Guided student technologists while running funding operations that scale the university’s developer ecosystem.",
+      "Delivered scalable healthcare web applications using React.js, Node.js, Java, and RESTful APIs, supporting clinical, administrative, and operational workflows for 50K+ active users.",
     highlights: [
-      "Secured 1st place in the PNW Coding Competition using Dijkstra's Algorithm to solve a satellite communications path challenge.",
-      "Mentored a cohort of 13 honors freshmen through foundational programming coursework and project critiques.",
-      "Delivered an Angular and Django inventory platform that reduced bookstore load times by 25% and improved usability.",
-    ],
-  },
-  {
-    role: "IT Intern · KBA Inc.",
-    period: "Jun 2021 – Sep 2022 · Bellevue, WA",
-    summary:
-      "Modernized enterprise infrastructure and security tooling for 500+ employees during a major cloud upgrade.",
-    highlights: [
-      "Streamlined SharePoint libraries and user lists for 540 concurrent users to enable upgrades across SharePoint, UKG, and Dynamics SL.",
-      "Deployed vulnerability scanners, SIEM, IDS/IPS, and firewall policies to harden endpoints while maintaining agile stakeholder communication.",
-      "Resolved Remote Gateway Server and VPN issues and integrated Azure with on-prem directories, keeping 400+ staff connected during the Dynamics SL 2018 rollout.",
+      "Owned development of mission-critical healthcare modules including patient records, appointment scheduling, clinical workflows, and reporting systems, maintaining 99.9% system availability.",
+      "Architected secure, high-throughput RESTful services enabling seamless data exchange between internal healthcare platforms and multiple third-party systems, improving interoperability by 35%.",
+      "Strengthened data privacy, security, and regulatory compliance by implementing industry best practices for handling sensitive patient information, reducing security incidents by 30%.",
+      "Delivered responsive and accessible UI components using HTML5, CSS3, and React.js, improving cross-browser compatibility and increasing user engagement scores by 25%.",
+      "Optimized backend data operations by integrating MySQL databases, designing efficient schemas, and tuning SQL queries, resulting in 30% faster data retrieval for healthcare applications.",
+      "Improved application reliability by developing comprehensive unit tests with JUnit, increasing test coverage to 80%+ and reducing production defects by 35%.",
     ],
   },
 ]
 
 const projects = [
+  {
+    title: "Financial Application Platform",
+    year: "2024",
+    summary:
+      "Enterprise-scale banking platform handling 100K+ daily transactions with real-time account management, payment processing, and comprehensive audit trails.",
+    meta: [
+      "Role: Sr. Software Engineer",
+      "Tools: Java, Node.js, React.js, MySQL, microservices architecture",
+    ],
+  },
+  {
+    title: "Healthcare Management System",
+    year: "2023",
+    summary:
+      "Comprehensive healthcare web application supporting clinical administration and operations for 50K+ active users with secure data exchange capabilities.",
+    meta: [
+      "Role: Software Engineer",
+      "Tools: React.js, Node.js, Java, RESTful APIs, MySQL",
+    ],
+  },
   {
     title: "Cyberforce",
     year: "2024",
@@ -388,7 +403,7 @@ const IndexPage = () => {
           <section className="hero reveal" id="home" data-animate data-section="home">
             <div className="hero__identity">
               <span className="hero__name">Sayed Ali</span>
-              <span className="hero__title">Software Developer</span>
+              <span className="hero__title">Software Engineer</span>
             </div>
             <div
               className={`hero__scroll-indicator ${scrollActive ? "hero__scroll-indicator--active" : ""}`}
@@ -408,9 +423,9 @@ const IndexPage = () => {
           >
             <header className="section__header">
               <span className="section__eyebrow">Experience</span>
-              <h2 className="section__title">Making complex workflows feel effortless</h2>
+              <h2 className="section__title">Enterprise software engineering across Finance and Healthcare</h2>
               <p className="section__summary">
-                I help growing teams align on product direction, validate experiments, and ship polished systems that scale.
+                I design and build scalable, high-performance systems that handle critical operations in banking and healthcare, with expertise in microservices, security, and enterprise integration.
               </p>
             </header>
             <div className="timeline">
@@ -439,9 +454,9 @@ const IndexPage = () => {
           >
             <header className="section__header">
               <span className="section__eyebrow">Selected Projects</span>
-              <h2 className="section__title">Shaping products from vision to launch</h2>
+              <h2 className="section__title">Building robust systems at scale</h2>
               <p className="section__summary">
-                A snapshot of collaborations where research, prototyping, and engineering came together to ship ambitious work.
+                Key projects demonstrating full-stack engineering, cloud architecture, database optimization, and security implementation across major enterprises.
               </p>
             </header>
             <div className="project-grid">
@@ -503,7 +518,7 @@ const IndexPage = () => {
               </p>
             </header>
             <div className="contact__links">
-              <a href="mailto:hudsonzaidi@gmail.com">Email</a>
+              <a href="mailto:sayed.hudson@gmail.com">Email</a>
               <a href="https://www.linkedin.com/in/sayedli/" target="_blank" rel="noreferrer">
                 LinkedIn
               </a>
@@ -514,8 +529,8 @@ const IndexPage = () => {
           </section>
 
           <footer className="footer">
-            <span>© {currentYear} Sayed Ali · Seattle</span>
-            <a href="mailto:hudsonzaidi@gmail.com">hudsonzaidi@gmail.com</a>
+            <span>© {currentYear} Sayed Ali · Auburn, WA</span>
+            <a href="mailto:sayed.hudson@gmail.com">sayed.hudson@gmail.com</a>
           </footer>
         </main>
       </div>
@@ -528,10 +543,10 @@ export default IndexPage
 export const Head = () => (
   <>
     <html lang="en" />
-    <title>Sayed Ali – Designer &amp; Engineer</title>
+    <title>Sayed Ali – Software Engineer</title>
     <meta
       name="description"
-      content="Sayed Ali's Portfolio– Product designer and engineer focused on thoughtful tools and inspiring experiences."
+      content="Sayed Ali's Portfolio – Software Engineer specializing in enterprise-scale financial and healthcare applications. Full-stack development with Java, Node.js, React, and cloud technologies."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
