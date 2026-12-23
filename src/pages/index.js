@@ -10,8 +10,12 @@ const navLinks = [
 
 const experiences = [
   {
+    role: "Software Engineer II · Fanatics",
+    period: "Present",
+  },
+  {
     role: "Sr. Software Engineer · Capital One",
-    period: "Jun 2023 – Present",
+    period: "Jun 2023 – Sep 2025",
     summary:
       "Engineered enterprise-scale financial applications leveraging Java, C#, Node.js, and React.js, supporting core banking capabilities such as account services, payment processing, and financial reporting for 100K+ daily transactions.",
     highlights: [
@@ -435,12 +439,16 @@ const IndexPage = () => {
                     <h3 className="timeline__role">{experience.role}</h3>
                     <span className="timeline__period">{experience.period}</span>
                   </header>
-                  <p className="timeline__summary">{experience.summary}</p>
-                  <ul className="timeline__list">
-                    {experience.highlights.map(highlight => (
-                      <li key={highlight}>{highlight}</li>
-                    ))}
-                  </ul>
+                  {experience.summary && (
+                    <p className="timeline__summary">{experience.summary}</p>
+                  )}
+                  {experience.highlights?.length > 0 && (
+                    <ul className="timeline__list">
+                      {experience.highlights.map(highlight => (
+                        <li key={highlight}>{highlight}</li>
+                      ))}
+                    </ul>
+                  )}
                 </article>
               ))}
             </div>
