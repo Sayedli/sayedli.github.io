@@ -14,7 +14,7 @@ const experiences = [
     period: "Present",
   },
   {
-    role: "Sr. Software Engineer · Capital One",
+    role: "Software Engineer II · Capital One",
     period: "Jun 2023 – Sep 2025",
     summary:
       "Engineered enterprise-scale financial applications leveraging Java, C#, Node.js, and React.js, supporting core banking capabilities such as account services, payment processing, and financial reporting for 100K+ daily transactions.",
@@ -50,7 +50,7 @@ const projects = [
     summary:
       "Enterprise-scale banking platform handling 100K+ daily transactions with real-time account management, payment processing, and comprehensive audit trails.",
     meta: [
-      "Role: Sr. Software Engineer",
+      "Role: Software Engineer II",
       "Tools: Java, Node.js, React.js, MySQL, microservices architecture",
     ],
   },
